@@ -1,0 +1,11 @@
+# Gizli bilgiler
+.env
+
+# Üretilen dosyalar
+node_modules/
+dist/
+venv/
+__pycache__/
+*.db
+*.db-wal
+*.db-shm
