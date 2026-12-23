@@ -2,6 +2,8 @@
 
 Dünyadan haberleri olayın geçtiği yerde gösteren canlı harita. Python (FastAPI + SQLite) backend, React + Leaflet arayüz.
 
+![PalserMap: Avrupa ve Orta Doğu üzerinde haber kümeleri, solda son haberler, altta saatlik haber yoğunluğu](docs/ekran-goruntusu.png)
+
 ## Çalıştırma
 
 Gerekenler: Python 3.10+ ve Node.js 18+.
